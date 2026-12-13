@@ -82,7 +82,7 @@ runs:
         INPUT_SG_CONFIG: ${{ inputs.sg_config }}
         INPUT_SG_FLAGS: ${{ inputs.sg_flags }}
         INPUT_CUSTOM_LANGUAGES: ${{ inputs.custom_languages }}
-        DEFAULT_SG_VERSION: 0.51.3
+        DEFAULT_SG_VERSION: 0.51.4
     - if: inputs.reporter == 'sarif'
       uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
       with:
